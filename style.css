@@ -1,0 +1,92 @@
+body{
+    background-image: url(img/fondo-naturaleza-plana_1308-20252.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    width: 100vw; /* viewport width */
+    height: 100vh; /* viewport height */
+    overflow-x: hidden;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+
+.cuadrado1{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(123, 79, 12);
+    position:relative;
+
+    animation: elena 1s infinite;
+    animation-direction: alternate;
+}
+
+.cuadrado2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(201, 31, 5);
+    position:relative;
+    z-index: 2;
+
+    animation: elena 1s 1, agrandar 2s 2;
+    animation-direction: alternate;
+    animation-delay: .3s;
+    animation-fill-mode:forwards;
+}
+
+.cuadrado3{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(119, 5, 201);
+    position:relative;
+
+    animation: elena 1s infinite;
+    animation-direction: alternate;
+    animation-delay: .5s;
+}
+
+/* animacion personajes */
+
+.panfilo{
+    display: block;
+    position: relative;
+    animation: moverse 6s 2;
+    animation-fill-mode: forwards;
+}
+
+.chiquillo{
+    transform: scale(.8);
+     display: block;
+    position: relative;
+    animation: moverse 3s 3;
+    animation-fill-mode: forwards;
+}
+
+
+@keyframes moverse{
+    from{
+        left: -50px;
+    }
+    to{
+       left: 1400px;
+    }
+}
+
+
+
+
+
+
+@keyframes elena{
+  from {top: 0px;}
+  50%{background-color: yellow;}
+  to {top: 200px;}
+}
+
+@keyframes agrandar{
+    from{transform: scale(1); opacity: 1;}
+     to{transform: scale(2.2);opacity: 0.3;}
+}
